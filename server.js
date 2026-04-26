@@ -25,6 +25,29 @@ const server = http.createServer(async (req, res) => {
             res.writeHead(404, { 'Content-Type': 'text/plain' });
             res.end('Recipe Not Found');
         }
+    } else if (req.url.startsWith('/api/recipes/') && req.method === 'PUT') {
+        const recipeId = req.url.split('/')[3];
+        let body = '';
+        req.on('data', chunk => {
+            body += chunk.toString();
+        });
+        req.on('end', async () => {
+            const updatedRecipe = JSON.parse(body);
+            updatedRecipe.id = parseInt(recipeId);
+            const recipesDataPath = path.join(__dirname, 'Recipe.json');
+            const data = await fs.promises.readFile(recipesDataPath, 'utf-8');
+            const recipesList = JSON.parse(data);
+            const index = recipesList.findIndex(r => r.id === updatedRecipe.id);
+            if (index !== -1) {
+                recipesList[index] = updatedRecipe;
+                await fs.promises.writeFile(recipesDataPath, JSON.stringify(recipesList, null, 2));
+                res.writeHead(200, { 'Content-Type': 'application/json' });
+                res.end(JSON.stringify(updatedRecipe));
+            } else {
+                res.writeHead(404, { 'Content-Type': 'text/plain' });
+                res.end('Recipe Not Found');
+            }
+        });
     } else if (req.url === '/api/recipes' && req.method === 'POST') {
         let body = '';
         req.on('data', chunk => {
