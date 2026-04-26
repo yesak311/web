@@ -98,5 +98,15 @@
     "servings": 2,
     "ingredients": "2 slices sourdough bread, 1 ripe avocado, 1 tbsp lemon juice, salt and pepper to taste, red pepper flakes, 2 poached eggs, everything bagel seasoning, fresh microgreens",
     "instructions": "Toast sourdough bread until golden and crispy. Cut avocado in half, remove pit, and scoop flesh into a bowl. Mash avocado with lemon juice, salt, and pepper. Spread mashed avocado generously on toast. Top each with a poached egg. Sprinkle with red pepper flakes and everything bagel seasoning. Add fresh microgreens on top. Serve immediately."
+  },
+  {
+    "name": "New York Cheesecake",
+    "authorName": "Chef Baker",
+    "prepTime": "30 mins",
+    "cookTime": "1 hr",
+    "servings": 12,
+    "ingredients": "1 1/2 cups graham cracker crumbs, 1/4 cup melted butter, 2 lbs cream cheese softened, 1 cup white sugar, 3 tbsp all-purpose flour, 5 large eggs, 1 cup sour cream, 1 tbsp vanilla extract",
+    "instructions": "Preheat oven to 325°F. Mix graham crumbs and melted butter; press into a 9-inch springform pan. Beat cream cheese, sugar, and flour until smooth. Add eggs one at a time, then blend in sour cream and vanilla. Pour filling over crust. Bake for 1 hour until centre is almost set. Cool on a rack, then refrigerate at least 4 hours before serving.",
+    "id": 11
   }
 ]
