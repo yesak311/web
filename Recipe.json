@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Chocolate Chip Cookies",
+    "authorName": "Baker Jane",
+    "prepTime": "15 mins",
+    "cookTime": "12 mins",
+    "servings": 24,
+    "ingredients": "2 1/4 cups all-purpose flour, 1 tsp baking soda, 1 tsp salt, 1 cup butter (softened), 3/4 cup granulated sugar, 3/4 cup packed brown sugar, 2 large eggs, 2 tsp vanilla extract, 2 cups chocolate chips",
+    "instructions": "Preheat oven to 375°F. Mix flour, baking soda, and salt in a bowl. Beat butter and both sugars until creamy. Add eggs and vanilla to butter mixture. Gradually blend in flour mixture. Stir in chocolate chips. Drop rounded tablespoons onto ungreased baking sheets. Bake 9 to 11 minutes or until golden brown. Cool on baking sheets for 2 minutes, then remove to wire racks."
+  },
+  {
+    "id": 2,
+    "name": "Spaghetti Carbonara",
+    "authorName": "Chef Mario",
+    "prepTime": "10 mins",
+    "cookTime": "20 mins",
+    "servings": 4,
+    "ingredients": "400g spaghetti, 200g pancetta or guanciale, 4 large egg yolks, 1 cup Parmesan cheese (grated), 2 cloves garlic (minced), black pepper to taste, salt for pasta water",
+    "instructions": "Bring a large pot of salted water to boil and cook spaghetti according to package directions. While pasta cooks, cut pancetta into small cubes and fry in a large pan until crispy. Add minced garlic to the pan and cook for 1 minute. In a bowl, whisk egg yolks with Parmesan cheese and plenty of black pepper. When pasta is al dente, reserve 1 cup of pasta water, then drain. Add hot pasta to the pan with pancetta (off heat). Quickly pour egg mixture over pasta, tossing constantly. Add pasta water as needed to create a creamy sauce. Serve immediately with extra Parmesan and pepper."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Stir Fry",
+    "authorName": "Chef Li",
+    "prepTime": "20 mins",
+    "cookTime": "15 mins",
+    "servings": 4,
+    "ingredients": "500g chicken breast (sliced), 2 cups mixed vegetables (bell peppers, broccoli, carrots), 3 tbsp soy sauce, 2 tbsp oyster sauce, 1 tbsp sesame oil, 2 cloves garlic (minced), 1 inch ginger (grated), 2 tbsp vegetable oil, cooked rice for serving",
+    "instructions": "Mix soy sauce, oyster sauce, and sesame oil in a small bowl. Heat vegetable oil in a wok or large pan over high heat. Add chicken and stir-fry until golden, about 5-6 minutes. Remove and set aside. Add a bit more oil if needed, then stir-fry vegetables for 3-4 minutes. Add garlic and ginger, cook for 30 seconds until fragrant. Return chicken to the wok, add the sauce mixture. Toss everything together for 2 minutes until well coated. Serve hot over cooked rice."
+  },
+  {
+    "id": 4,
+    "name": "Beef Tacos",
+    "authorName": "Maria Garcia",
+    "prepTime": "15 mins",
+    "cookTime": "20 mins",
+    "servings": 6,
+    "ingredients": "500g ground beef, 1 packet taco seasoning (or homemade), 12 taco shells, 1 cup shredded lettuce, 1 cup diced tomatoes, 1 cup shredded cheddar cheese, 1/2 cup sour cream, 1/4 cup chopped cilantro, hot sauce (optional)",
+    "instructions": "Brown ground beef in a large skillet over medium-high heat. Drain excess fat, then add taco seasoning and water as directed on packet. Simmer for 5-7 minutes until sauce thickens. Warm taco shells according to package directions. Fill each shell with seasoned beef. Top with lettuce, tomatoes, cheese, sour cream, and cilantro. Add hot sauce if desired. Serve immediately."
+  },
+  {
+    "id": 5,
+    "name": "Greek Salad",
+    "authorName": "Chef Nikos",
+    "prepTime": "15 mins",
+    "cookTime": "0 mins",
+    "servings": 4,
+    "ingredients": "4 large tomatoes (chopped), 1 cucumber (sliced), 1/2 red onion (thinly sliced), 1 green bell pepper (sliced), 200g feta cheese (cubed), 100g kalamata olives, 4 tbsp olive oil, 2 tbsp red wine vinegar, 1 tsp dried oregano, salt and pepper to taste",
+    "instructions": "Combine tomatoes, cucumber, red onion, and bell pepper in a large bowl. Add olives and feta cheese cubes. In a small jar, shake together olive oil, red wine vinegar, and oregano. Pour dressing over salad. Toss gently to combine. Season with salt and pepper. Serve immediately or chill for 30 minutes to let flavors meld."
+  },
+  {
+    "id": 6,
+    "name": "Banana Pancakes",
+    "authorName": "Healthy Eater",
+    "prepTime": "10 mins",
+    "cookTime": "15 mins",
+    "servings": 4,
+    "ingredients": "2 ripe bananas (mashed), 2 eggs, 1 cup milk, 1 1/2 cups flour, 2 tbsp sugar, 1 tsp baking powder, 1/2 tsp cinnamon, butter for cooking, maple syrup for serving, fresh berries for topping",
+    "instructions": "Mash bananas in a large bowl. Whisk in eggs and milk. In another bowl, mix flour, sugar, baking powder, and cinnamon. Add dry ingredients to wet ingredients, stirring until just combined. Heat a non-stick pan over medium heat and add a little butter. Pour 1/4 cup batter per pancake. Cook until bubbles form on surface, then flip and cook other side. Serve with maple syrup and fresh berries."
+  },
+  {
+    "id": 7,
+    "name": "Mushroom Risotto",
+    "authorName": "Chef Isabella",
+    "prepTime": "10 mins",
+    "cookTime": "35 mins",
+    "servings": 4,
+    "ingredients": "1.5 cups arborio rice, 400g mixed mushrooms (sliced), 1 onion (finely chopped), 3 cloves garlic (minced), 1/2 cup white wine, 4 cups vegetable broth (warm), 1/2 cup Parmesan cheese, 2 tbsp butter, 2 tbsp olive oil, fresh thyme for garnish",
+    "instructions": "Heat olive oil in a large pan, sauté mushrooms until golden. Set aside. In the same pan, sauté onion until translucent, then add garlic. Add rice and toast for 2 minutes, stirring constantly. Pour in white wine and stir until absorbed. Add warm broth one ladle at a time, stirring until absorbed before adding more. Continue for about 18-20 minutes until rice is creamy but al dente. Stir in mushrooms, butter, and Parmesan cheese. Season to taste and serve with fresh thyme."
+  },
+  {
+    "id": 8,
+    "name": "Pad Thai",
+    "authorName": "Chef Som",
+    "prepTime": "20 mins",
+    "cookTime": "15 mins",
+    "servings": 4,
+    "ingredients": "200g rice noodles, 200g shrimp or tofu, 3 tbsp fish sauce, 2 tbsp tamarind paste, 2 tbsp sugar, 2 eggs (beaten), 1 cup bean sprouts, 4 green onions (chopped), 1/4 cup roasted peanuts, lime wedges, fresh cilantro",
+    "instructions": "Soak rice noodles in warm water for 30 minutes, then drain. Mix fish sauce, tamarind paste, and sugar to make the sauce. Heat oil in a wok over high heat. Cook shrimp or tofu until done, set aside. Push ingredients to side, add beaten eggs and scramble. Add noodles and sauce, toss well. Add bean sprouts and green onions, cook for 1 minute. Serve topped with peanuts, cilantro, and lime wedges."
+  },
+  {
+    "id": 9,
+    "name": "Chocolate Lava Cake",
+    "authorName": "Pastry Chef",
+    "prepTime": "15 mins",
+    "cookTime": "12 mins",
+    "servings": 4,
+    "ingredients": "200g dark chocolate, 100g butter, 3 eggs, 3 egg yolks, 100g sugar, 50g flour, butter and cocoa for ramekins, vanilla ice cream for serving, fresh raspberries",
+    "instructions": "Preheat oven to 425°F (220°C). Butter 4 ramekins and dust with cocoa powder. Melt chocolate and butter together, let cool slightly. Whisk eggs, egg yolks, and sugar until thick and pale. Fold chocolate mixture into egg mixture. Fold in flour until just combined. Divide batter among ramekins. Bake for 12 minutes until edges are set but center is soft. Let rest 1 minute, then invert onto plates. Serve immediately with ice cream and raspberries."
+  },
+  {
+    "id": 10,
+    "name": "Avocado Toast",
+    "authorName": "Cafe Morning",
+    "prepTime": "5 mins",
+    "cookTime": "5 mins",
+    "servings": 2,
+    "ingredients": "2 slices sourdough bread, 1 ripe avocado, 1 tbsp lemon juice, salt and pepper to taste, red pepper flakes, 2 poached eggs, everything bagel seasoning, fresh microgreens",
+    "instructions": "Toast sourdough bread until golden and crispy. Cut avocado in half, remove pit, and scoop flesh into a bowl. Mash avocado with lemon juice, salt, and pepper. Spread mashed avocado generously on toast. Top each with a poached egg. Sprinkle with red pepper flakes and everything bagel seasoning. Add fresh microgreens on top. Serve immediately."
+  }
+]
