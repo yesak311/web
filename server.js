@@ -48,6 +48,21 @@ const server = http.createServer(async (req, res) => {
                 res.end('Recipe Not Found');
             }
         });
+    } else if (req.url.startsWith('/api/recipes/') && req.method === 'DELETE') {
+        const recipeId = req.url.split('/')[3];
+        const recipesDataPath = path.join(__dirname, 'Recipe.json');
+        const data = await fs.promises.readFile(recipesDataPath, 'utf-8');
+        const recipesList = JSON.parse(data);
+        const index = recipesList.findIndex(r => r.id === parseInt(recipeId));
+        if (index !== -1) {
+            recipesList.splice(index, 1);
+            await fs.promises.writeFile(recipesDataPath, JSON.stringify(recipesList, null, 2));
+            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ message: 'Recipe deleted successfully' }));
+        } else {
+            res.writeHead(404, { 'Content-Type': 'text/plain' });
+            res.end('Recipe Not Found');
+        }
     } else if (req.url === '/api/recipes' && req.method === 'POST') {
         let body = '';
         req.on('data', chunk => {
